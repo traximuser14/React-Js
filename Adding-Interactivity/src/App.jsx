@@ -1,7 +1,7 @@
 // Application ka main component
 import CheckBoxes from "./CheckBoxes";
 import Controlled from "./ControlledComponent";
-import NestedObject from "./NestedObject";
+import ArrayFilter from "./FilterMethod";
 import Radio from "./RadioDropdown";
 export default function App() {
   return (
@@ -22,7 +22,9 @@ export default function App() {
       <CheckBoxes />
       <Radio />
       {/* <Increase /> */}
-      <NestedObject />
+      {/* <NestedObject /> */}
+      {/* <ArrayInState /> */}
+      <ArrayFilter />
     </>
   );
 }

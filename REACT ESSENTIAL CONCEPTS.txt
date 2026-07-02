@@ -1,0 +1,39 @@
+// Most important & critical concepts of react js 
+
+https://chatgpt.com/share/6a31a5b6-5994-83e8-80c0-a3f132533548
+
+// function Naming conventions 
+
+https://chatgpt.com/share/6a451929-a704-83e8-82b5-a4af6e1055dc
+
+// Props & Children most imp
+
+https://chatgpt.com/share/6a21b4be-5250-8320-a5f7-286db6a0aa7a
+
+// Props 
+
+https://chatgpt.com/share/6a21b1da-c688-8323-b71f-bf9217026fda
+
+// Conditional Rendering in React 
+
+https://chatgpt.com/share/6a231435-ca70-8323-b911-bb182266e163
+
+// Ternary Operator & Condition if/else
+
+https://chatgpt.com/share/6a2820fe-3684-8322-bd9a-68819b137fe4
+
+// GitHub Tracked & UnTracked Files kia hoti han
+
+https://chatgpt.com/share/69f8f2af-09d0-8321-8385-344c2474bd92
+
+// GitHub git checkout -b new-feature vs git switch -c new-feature
+
+https://chatgpt.com/share/69fa055f-6f88-8322-9159-ad039ad36e42
+
+// Git checkout vs switch 
+
+https://chatgpt.com/share/69fa055f-6f88-8322-9159-ad039ad36e42
+
+// Function name kia rakhne chaiye yea components ke names
+
+https://chatgpt.com/share/6a451929-a704-83e8-82b5-a4af6e1055dc
